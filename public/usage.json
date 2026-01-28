@@ -1,0 +1,30 @@
+{
+  "totalTokens": 103363,
+  "totalCost": 0.02221,
+  "messagesSent": 258,
+  "activeTime": "0m",
+  "model": "kimi-k2.5",
+  "contextWindow": 262144,
+  "lastSession": "2026-01-28T09:52:07.310Z",
+  "pricing": {
+    "model": "kimi-k2.5",
+    "inputCacheHit": 0.1,
+    "inputCacheMiss": 0.6,
+    "output": 3,
+    "contextWindow": 262144,
+    "unit": "per 1M tokens",
+    "currency": "USD"
+  },
+  "breakdown": {
+    "inputTokens": 102814,
+    "inputCacheHit": 82251,
+    "inputCacheMiss": 20563,
+    "outputTokens": 549,
+    "inputCostHit": 0.008225,
+    "inputCostMiss": 0.012338,
+    "outputCost": 0.001647,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 0
+  },
+  "source": "clawdbot-session"
+}
